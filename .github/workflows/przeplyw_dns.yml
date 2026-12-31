@@ -80,3 +80,7 @@ jobs:
       - name: Test 2 — named-checkzone
         run: |
           docker run --rm --pull always $IMAGE_NAME /bin/bash -c "named-checkzone konrad.lan /etc/bind/db.konrad.lan"
+
+      - name: Wylogowanie z Docker Hub
+        if: always()
+        run: docker logout

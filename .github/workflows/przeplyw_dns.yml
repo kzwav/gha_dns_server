@@ -4,7 +4,7 @@ on:
   push:
   workflow_dispatch:
 
-  jobs:
+jobs:
   utworzenie-oraz-wyslanie_obrazu:
     runs-on: ubuntu-latest
 
